@@ -2,7 +2,12 @@
 
 use App\Http\Controllers\Admin\ProductController as AdminProductController;
 use App\Http\Controllers\LoginController;
+use App\Http\Controllers\ShopController;
 use Illuminate\Support\Facades\Route;
+
+Route::get('/', [ShopController::class, 'home'])->name('home');
+Route::get('/tooted', [ShopController::class, 'index'])->name('products.index');
+Route::get('/tooted/{product:slug}', [ShopController::class, 'show'])->name('products.show');
 
 Route::middleware('guest')->group(function () {
     Route::get('/admin/login', [LoginController::class, 'create'])->name('login');
