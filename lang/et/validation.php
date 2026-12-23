@@ -1,0 +1,45 @@
+<?php
+
+return [
+    'required' => 'Täida väli „:attribute”.',
+    'required_if' => 'Täida väli „:attribute”.',
+    'email' => 'Kontrolli e-posti aadressi.',
+    'string' => 'Väli „:attribute” peab olema tekst.',
+    'numeric' => 'Väli „:attribute” peab olema number.',
+    'integer' => 'Väli „:attribute” peab olema täisarv.',
+    'decimal' => 'Väljal „:attribute” võib olla kuni 2 kohta pärast koma.',
+    'min' => [
+        'numeric' => 'Väli „:attribute” peab olema vähemalt :min.',
+        'string' => 'Väljal „:attribute” peab olema vähemalt :min tähemärki.',
+    ],
+    'max' => [
+        'numeric' => 'Väli „:attribute” võib olla kuni :max.',
+        'string' => 'Väljal „:attribute” võib olla kuni :max tähemärki.',
+        'file' => 'Pilt võib olla kuni :max kB.',
+        'array' => 'Korraga saab lisada kuni :max pilti.',
+    ],
+    'image' => 'Fail peab olema pilt.',
+    'mimes' => 'Pilt peab olema tüüpi :values.',
+    'uploaded' => 'Pildi üleslaadimine ei õnnestunud.',
+    'regex' => 'Kontrolli välja „:attribute”.',
+    'exists' => 'Tehtud valikut ei ole olemas.',
+    'in' => 'Tehtud valikut ei ole olemas.',
+
+    'attributes' => [
+        'name' => 'nimi',
+        'email' => 'e-post',
+        'password' => 'parool',
+        'message' => 'sõnum',
+        'description' => 'kirjeldus',
+        'price' => 'hind',
+        'category' => 'kategooria',
+        'brand' => 'bränd',
+        'sizes' => 'suurused',
+        'size' => 'suurus',
+        'quantity' => 'kogus',
+        'phone' => 'telefon',
+        'delivery_method' => 'tarneviis',
+        'address' => 'aadress või pakiautomaat',
+        'max_hind' => 'hind kuni',
+    ],
+];
