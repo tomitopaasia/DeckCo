@@ -1,0 +1,10 @@
+[
+ {"nimi":"Buldog 8.0 laud","kategooria":"Rulalauad","bränd":"Deck Co.","hind":64.90,"suurus":["8.0\""],"kirjeldus":"Seitsmekihiline vahtralaud tänavasõiduks. Kerge kumerus hoiab jala kindlalt paigal.","uus":true,"populaarne":true},
+ {"nimi":"Kirss 8.25 laud","kategooria":"Rulalauad","bränd":"Kivi","hind":69.90,"suurus":["8.25\""],"kirjeldus":"Laiem laud rambi ja pargi jaoks. Kirsipunane põhi, must pealispind.","uus":true,"populaarne":false},
+ {"nimi":"Esimene rula","kategooria":"Komplektid","bränd":"Deck Co.","hind":89.00,"suurus":["7.75\"","8.0\""],"kirjeldus":"Kokku pandud rula algajale. Võta karbist välja ja mine sõitma.","uus":false,"populaarne":true},
+ {"nimi":"Asfalt 52 rattad","kategooria":"Rattad ja teljed","bränd":"Rööbas","hind":34.50,"suurus":["52 mm"],"kirjeldus":"Kõvad rattad siledale asfaldile ja trikkidele. Pakis on neli ratast.","uus":false,"populaarne":true},
+ {"nimi":"Rööbas teljed","kategooria":"Rattad ja teljed","bränd":"Rööbas","hind":49.00,"suurus":["139 mm","144 mm"],"kirjeldus":"Tugevad alumiiniumist teljed. Hind on kahe telje kohta.","uus":false,"populaarne":false},
+ {"nimi":"Buldogi pusa","kategooria":"Riided","bränd":"Deck Co.","hind":59.00,"suurus":["S","M","L","XL"],"kirjeldus":"Paks puuvillane pusa, seljal suur buldog. Avar lõige.","uus":true,"populaarne":true},
+ {"nimi":"Kvartali T-särk","kategooria":"Riided","bränd":"Kivi","hind":27.00,"suurus":["S","M","L","XL"],"kirjeldus":"Raskem puuvill, mis peab kukkumistele vastu. Väike logo rinnal.","uus":false,"populaarne":false},
+ {"nimi":"Betoon tossud","kategooria":"Jalatsid","bränd":"Kivi","hind":79.00,"suurus":["40","41","42","43","44","45"],"kirjeldus":"Seemisnahast tossud paksema ninaosaga. Lame tald annab hea haarde.","uus":true,"populaarne":true}
+]
