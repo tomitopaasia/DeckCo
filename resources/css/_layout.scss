@@ -1,0 +1,63 @@
+.header {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  height: 64px;
+  padding: 0 var(--serv);
+  font-weight: 600;
+  color: var(--valge);
+  background: var(--must);
+
+  a { text-decoration: none; &:hover, &[aria-current] { text-decoration: underline; text-decoration-color: var(--kirss-hele); text-decoration-thickness: 3px; text-underline-offset: 8px; } }
+  .logo { margin-right: auto; text-decoration: none; }
+}
+.logo { font-size: var(--h3); font-weight: 800; line-height: 1.2; letter-spacing: -.01em; img { width: auto; height: 40px; } }
+.menu-button { padding: 10px 0; font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+
+@media (max-width: 767px) {
+  .nav {
+    position: fixed;
+    inset: 64px 0 0;
+    visibility: hidden;
+    padding: 40px var(--serv);
+    background: var(--must);
+    &.is-open { visibility: visible; }
+    ul { display: grid; gap: 20px; }
+    a { font-size: var(--h2); font-weight: 800; letter-spacing: -.02em; }
+  }
+  .menu-open { overflow: hidden; }
+  .cart-link { padding: 10px 0; }
+}
+@media (min-width: 768px) {
+  .header { height: 76px; }
+  .nav ul { display: flex; gap: 24px; }
+  .menu-button { display: none; }
+}
+@media (min-width: 1200px) {
+  .header { height: 88px; gap: 40px; }
+  .nav ul { gap: 40px; }
+}
+
+.footer {
+  display: grid;
+  gap: 32px;
+  padding: 48px var(--serv);
+  color: var(--valge);
+  background: var(--must);
+  h2 { margin-bottom: 8px; font-size: var(--tekst); line-height: 1.5; letter-spacing: 0; font-weight: 700; }
+  a { text-decoration: none; &:hover { text-decoration: underline; } }
+  .logo { margin-bottom: 12px; }
+
+  @media (min-width: 768px) { display: flex; justify-content: space-between; padding: 48px var(--serv); }
+  @media (min-width: 1200px) { padding: 72px var(--serv); }
+}
+
+.section { display: grid; gap: 24px; padding: var(--plokk) var(--serv); @media (min-width: 768px) { gap: 40px; } }
+.section--tight { padding-top: 0; }
+.section--page { padding-top: 40px; @media (min-width: 768px) { padding-top: 72px; } }
+.section__head { display: flex; justify-content: space-between; align-items: end; gap: 16px; }
+.more { font-weight: 700; color: var(--kirss); @media (max-width: 767px) { display: none; } }
+
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px var(--vahe); @media (min-width: 768px) { row-gap: 48px; } @media (min-width: 1200px) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

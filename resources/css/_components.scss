@@ -1,0 +1,60 @@
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px 28px;
+  font: 700 var(--tekst) / 1.5 Archivo, system-ui, sans-serif;
+  color: var(--valge);
+  text-decoration: none;
+  background: var(--kirss);
+  border: 0;
+  border-radius: var(--nurk);
+  cursor: pointer;
+  transition: background-color .15s;
+  &:hover { background: var(--kirss-tume); }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  a { display: grid; gap: 4px; text-decoration: none; }
+  picture, .no-image { display: block; margin-bottom: 8px; overflow: hidden; background: #EBE4DA; }
+  img, .no-image { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: transform .3s; }
+  a:hover img { transform: scale(1.03); }
+  a:hover h3 { text-decoration: underline; text-decoration-color: var(--kirss); text-underline-offset: 4px; }
+  p:not(.price) { display: -webkit-box; overflow: hidden; font-size: var(--vaike); line-height: 1.4; color: var(--hall); -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; }
+  @media (min-width: 768px) { picture, .no-image { margin-bottom: 12px; } }
+}
+.card__brand { font-size: var(--vaike); line-height: 1.4; color: var(--hall); }
+
+.arrows { display: flex; gap: 8px;
+  button { width: 48px; height: 48px; font-size: 26px; line-height: 1; color: var(--valge); background: var(--must); border: 0; border-radius: var(--nurk); cursor: pointer; &:hover { background: var(--kirss); } &:disabled { color: var(--hall); background: var(--joon); cursor: default; } }
+}
+.slider { display: flex; gap: var(--vahe); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+  > * { flex: 0 0 calc((100% - var(--vahe)) / 2); min-width: 0; scroll-snap-align: start; }
+  @media (min-width: 1200px) { > * { flex-basis: calc((100% - 3 * var(--vahe)) / 4); } }
+}
+
+.field { display: grid; gap: 8px; align-content: start;
+  label, legend { font-size: var(--vaike); font-weight: 600; line-height: 1.4; }
+}
+input:not([type=radio]), select, textarea { width: 100%; min-height: 52px; padding: 10px 16px; font: inherit; color: var(--must); background: var(--valge); border: 1px solid var(--hall); border-radius: var(--nurk); }
+textarea { min-height: 180px; resize: vertical; }
+[aria-invalid=true] { border: 2px solid var(--kirss) !important; }
+.error { font-size: var(--vaike); line-height: 1.4; color: var(--kirss); }
+.status { padding: 16px 20px; background: var(--valge); border-left: 4px solid var(--kirss); }
+.empty { display: grid; gap: 20px; justify-items: start; }
+input[type=radio] { width: 20px; height: 20px; margin: 0; accent-color: var(--kirss); }
+
+.filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: end;
+  .button { width: 100%; min-height: 52px; padding-block: 12px; }
+  @media (min-width: 768px) { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 24px; }
+  @media (min-width: 1200px) { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+.pagination { display: flex; gap: 24px; align-items: center; font-weight: 600; a { color: var(--kirss); } }
+
+// Back-endi teated ja vormid
+.notice { padding: 24px var(--serv) 0; a { font-weight: 700; } }
+.lines form { display: contents; }
+.no-image { background: #EBE4DA; }

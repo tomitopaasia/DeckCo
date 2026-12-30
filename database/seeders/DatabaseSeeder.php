@@ -7,6 +7,7 @@ use App\Models\Category;
 use App\Models\Product;
 use App\Models\User;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\Storage;
 
 class DatabaseSeeder extends Seeder
 {
@@ -41,7 +42,7 @@ class DatabaseSeeder extends Seeder
 
         // Uued tooted luuakse viimasena, et need oleksid avalehel eespool.
         foreach (collect($rows)->sortBy('uus') as $row) {
-            Product::create([
+            $product = Product::create([
                 'category_id' => Category::firstOrCreate(['name' => $row['kategooria']])->id,
                 'brand_id' => Brand::firstOrCreate(['name' => $row['bränd']])->id,
                 'name' => $row['nimi'],
@@ -50,6 +51,19 @@ class DatabaseSeeder extends Seeder
                 'sizes' => $row['suurus'],
                 'is_popular' => $row['populaarne'],
             ]);
+
+            foreach ($row['pildid'] as $name) {
+                $this->addImage($product, $name);
+            }
         }
+    }
+
+    private function addImage(Product $product, string $name): void
+    {
+        foreach ([400, 800] as $width) {
+            Storage::disk('public')->put("products/$name-$width.webp", file_get_contents(database_path("data/pildid/$name-$width.webp")));
+        }
+
+        $product->images()->create(['path' => "products/$name-800.webp"]);
     }
 }

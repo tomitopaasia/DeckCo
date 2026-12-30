@@ -10,6 +10,7 @@ use App\Models\Order;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Mail;
+use Illuminate\Support\Facades\Storage;
 use Tests\TestCase;
 
 class ShopTest extends TestCase
@@ -29,6 +30,8 @@ class ShopTest extends TestCase
             $this->get($url)->assertOk();
         }
         $this->get('/tooted/pole-olemas')->assertNotFound();
+        $this->get('/tooted/buldog-80-laud')->assertSee('products/toode-laud-400.webp')->assertSee('Näita pilti 3');
+        Storage::disk('public')->assertExists('products/toode-laud-800.webp');
     }
 
     public function test_products_can_be_filtered_searched_and_sorted(): void

@@ -31,7 +31,7 @@ class ShopController extends Controller
         ]);
 
         return view('shop.products', [
-            'products' => Product::with(['images', 'brand'])->filter($filters)->paginate(6)->withQueryString(),
+            'products' => Product::with(['images', 'brand'])->filter($filters)->paginate(8)->withQueryString(),
             'categories' => Category::orderBy('name')->get(),
             'brands' => Brand::orderBy('name')->get(),
             'filters' => $filters,
