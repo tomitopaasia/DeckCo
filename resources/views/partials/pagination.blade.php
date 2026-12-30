@@ -1,5 +1,5 @@
 @if ($paginator->hasPages())
-    <nav aria-label="Lehed">
+    <nav class="pagination" aria-label="Lehed">
         @if (! $paginator->onFirstPage())
             <a href="{{ $paginator->previousPageUrl() }}" rel="prev">Eelmine</a>
         @endif

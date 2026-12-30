@@ -1,0 +1,30 @@
+// Samad nimed ja väärtused nagu Figmas (Variables ja Text Styles).
+:root {
+  --kirss: #B11226;
+  --kirss-tume: #7A0C1A;
+  --kirss-hele: #FF5A5F;
+  --must: #161314;
+  --paber: #F6F3EF;
+  --valge: #FFFFFF;
+  --hall: #6B6265;
+  --joon: #D9D1C9;
+
+  --h1: 50px;
+  --h2: 34px;
+  --h3: 18px;
+  --tekst: 16px;
+  --vaike: 14px;
+
+  --serv: 20px;
+  --vahe: 16px;
+  --plokk: 64px;
+  --nurk: 4px;
+}
+
+@media (min-width: 768px) {
+  :root { --h1: 76px; --h2: 42px; --h3: 24px; --tekst: 17px; --vaike: 15px; --serv: 40px; --vahe: 24px; --plokk: 80px; }
+}
+
+@media (min-width: 1200px) {
+  :root { --h1: clamp(76px, 5.84vw, 112px); --h2: 52px; --h3: 26px; --tekst: 18px; --serv: max(6.25vw, calc((100vw - 1680px) / 2)); --vahe: 32px; --plokk: 120px; }
+}

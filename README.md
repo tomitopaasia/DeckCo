@@ -21,10 +21,12 @@ WordPress oleks kiirem, kui lehel oleks peamiselt tekst. Siin on oma toodete vä
 
 ## Paigaldamine
 
-**Vaja on:** PHP 8.3 või uuem (laiendused `pdo_sqlite`, `mbstring`, `openssl`, `fileinfo`), Composer ja Git. Andmebaas on SQLite, eraldi serverit pole vaja.
+**Vaja on:** PHP 8.3 või uuem (laiendused `pdo_sqlite`, `mbstring`, `openssl`, `fileinfo`), Composer, Node.js 22 või uuem ja Git. Andmebaas on SQLite, eraldi serverit pole vaja.
 
 ```powershell
 composer install
+npm install
+npm run build
 copy .env.example .env
 php artisan key:generate
 ```
@@ -43,6 +45,14 @@ Kui küsitakse, kas luua andmebaasi fail, vasta `yes`.
 - Admin: http://localhost:8000/admin/login (e-post on `.env` failis real `ADMIN_EMAIL`)
 
 Testid: `php artisan test`
+
+## Kujundus
+
+Välimus tuleb III moodulist: samad SCSS-failid on kaustas `resources/css` ja sama JavaScript failis `resources/js/ui.js`. Vaated on kaustas `resources/views`. Pärast SCSS-i või JavaScripti muutmist käivita `npm run build`.
+
+Logo läheb faili `public/logo.svg` ja saidi ikoon faili `public/favicon.svg`. Kui neid pole, näitab leht nime „Deck Co.”.
+
+Näidistooted ja nende pildid lisab `php artisan migrate --seed` (kaust `database/data`). Muid tooteid saab lisada adminis.
 
 ## Kontaktivormi e-kirjad
 
@@ -75,4 +85,4 @@ Vaikimisi (`MAIL_MAILER=log`) kirjutatakse kiri faili `storage/logs/laravel.log`
 
 ## AI kasutamine
 
-Koodi kirjutamisel kasutati AI-d (Claude) õpetaja loal.
+Koodi kirjutamisel kasutati AI-d (Claude) õpetaja loal. Ka tootepildid ja avalehe pildid on tehtud AI-ga (Figma, mudel gpt-image-2.5-flare).
